@@ -1,28 +1,24 @@
 {
-  "updated": "2026-11-29T18:01:40.307Z",
+  "updated": "2026-11-30T00:04:30.975Z",
   "timezone": "Europe/Rome",
   "minNights": 2,
   "checkinFrom": "15:00",
   "checkoutBy": "11:00",
   "horizon": {
-    "from": "2026-11-29",
-    "to": "2027-11-29"
+    "from": "2026-11-30",
+    "to": "2027-11-30"
   },
   "ranges": [
     {
-      "from": "2026-11-29",
-      "to": "2026-11-30"
-    },
-    {
       "from": "2027-10-01",
-      "to": "2027-11-29"
+      "to": "2027-11-30"
     }
   ],
   "sources": {
     "airbnb": {
       "label": "Airbnb",
       "ok": true,
-      "events": 2
+      "events": 1
     },
     "booking": {
       "label": "Booking.com",
